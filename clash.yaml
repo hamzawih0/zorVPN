@@ -1,6 +1,6 @@
 # ╔══════════════════════════════════════════════════════════════════════════════╗
 # ║                  zorVPN — 100% Verified Green Subscription                 ║
-# ║  Auto-generated: 2026-12-08T17:21:00Z                                  ║
+# ║  Auto-generated: 2026-12-09T02:58:48Z                                  ║
 # ║  Nodes:   50 | Countries: 12 | Tested: 100% Functional Latency Verified        ║
 # ║  Compatible: Clash Verge Rev, ClashX, Stash, Shadowrocket, FlClash, Sing-box║
 # ╚══════════════════════════════════════════════════════════════════════════════╝
@@ -106,45 +106,6 @@ dns:
       - "+.googleapis.com"
 
 proxies:
-- name: '🇺🇸 United States #01 VLESS'
-  type: vless
-  server: 154.40.137.87
-  port: 443
-  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
-    short-id: 93923204863bd5bd
-  servername: www.apple.com
-  client-fingerprint: safari
-- name: '🇨🇭 Switzerland #01 VLESS'
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  udp: true
-  network: tcp
-  tls: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-    short-id: e5bf7369f94cab43
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: '🇺🇸 United States #02 VLESS'
-  type: vless
-  server: 5.181.171.2
-  port: 443
-  uuid: a87bf8a2-17a4-3054-b51e-876b5f1d0f24
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: YNGotlyAx3ELUmi4lxOUjiEDmibqf1pPUTE9o3YYT2Y
-  servername: speed.cloudflare.com
 - name: '🇬🇧 United Kingdom #01 VLESS'
   type: vless
   server: 87.58.203.23
@@ -159,74 +120,19 @@ proxies:
     short-id: 7da3ba09a037e956
   servername: nl8.zelviroi.org
   client-fingerprint: firefox
-- name: '🇫🇮 Finland #01 VLESS'
-  type: vless
-  server: 13.143.67.245
-  port: 443
-  uuid: d6517c1d-f348-4435-a82d-a8c0f6ceef5a
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: su9BR8wuVzEIqOyGe86KUp2ZfEqSJbfOlQVhzql9xFQ
-    short-id: 397921f284dc112d
-  servername: www.nokia.com
-  client-fingerprint: safari
-- name: '🇺🇸 United States #03 VLESS'
-  type: vless
-  server: 169.40.42.35
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  servername: yahoo.com
-  client-fingerprint: ios
 - name: '🌍 Other #01 VLESS'
   type: vless
-  server: caudal-reason.freevideochats.org
+  server: hiccuped-tacos.sports-streams.org
   port: 443
-  uuid: 44c8b101-0548-403f-8396-f8ebdeee0259
+  uuid: dc1ae017-2aba-41bb-9395-fd0cce5bbfe6
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
     public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-  servername: supersklep.pl
+  servername: www.gr-cdn.com
   client-fingerprint: chrome
-- name: '🇷🇺 Russia #01 VLESS'
-  type: vless
-  server: 9a7c6ct.msk5.hopnode.icu
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-    short-id: 2c88f347d4db6b6c
-  servername: 9a7c6ct.msk5.hopnode.icu
-- name: '🇫🇷 France #01 VLESS'
-  type: vless
-  server: mrs.safe-connect.info
-  port: 443
-  uuid: 304bdd4b-a005-422d-a815-915b7b2552ea
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: esThHTzCY1Bnk1N9vPbcROctLNmKsBkSy1fvDKJ2718
-    short-id: dc1118338b14fbd8
-  servername: mrs.safe-connect.info
-  client-fingerprint: firefox
 - name: '🇳🇱 The Netherlands #01 VLESS'
   type: vless
   server: 45.86.61.133
@@ -241,76 +147,46 @@ proxies:
     short-id: 15affa0af66dfc79
   servername: deepl.com
   client-fingerprint: qq
-- name: '🇬🇧 United Kingdom #02 VLESS'
+- name: '🇳🇱 The Netherlands #02 VLESS'
   type: vless
-  server: uk5c.0a0.uk
+  server: 147.45.61.144
   port: 443
-  uuid: eaeb11df-db7e-48e1-8083-2f8550cca695
+  uuid: 04812b68-47ad-48ee-b96d-ab9127679634
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo
-    short-id: 4a1fc9b79d8314d4
-  servername: www.apple.com
-- name: '🇩🇪 Germany #01 VLESS'
+    public-key: tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs
+    short-id: b725584749527b07
+  servername: s2.frenchymyrsep.click
+- name: '🇷🇺 Russia #01 VLESS'
   type: vless
-  server: gm2.cdnbeelinebp.space
+  server: nl-ams-ovh-01.kolhoz.fuck-rkn.xyz
   port: 443
-  uuid: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Zt0h6JXTBSsDwgl1duhGNc3q6tpE1IVYbJcThjTN9gY
-    short-id: 072e288e84e5dd58
-  servername: gm2.cdnbeelinebp.space
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+- name: '🌐 Greece #01 VLESS'
+  type: vless
+  server: 217.12.194.226
+  port: 443
+  uuid: b8cff836-8a21-4b72-a77d-231c8678c711
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: oOp4xgD1R9MGm17qYp4XIHiq1dAfTaknr39UvhOv8Gc
+    short-id: ab55ed2e71e8f58e
+  servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: '🇫🇷 France #02 VLESS'
-  type: vless
-  server: frn10.mobileemdad.top
-  port: 443
-  uuid: 0e1901cc-77b0-4415-b17f-bb2cc45a9a4b
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ
-    short-id: 377d
-  servername: delivery.mp.microsoft.com
-  client-fingerprint: ios
-- name: '🇮🇷 Iran #01 VLESS'
-  type: vless
-  server: ml1.qazrel.ir
-  port: 2083
-  uuid: cfcdda94-92be-4366-a42a-864cb7cd40bb
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 9opA4KwCnwrkHx6GZayvLtm6LtMuLwY_B-NvsMU0cxY
-    short-id: c43fdefc0bba1997
-  servername: speed.cloudflare.com
-  client-fingerprint: chrome
-- name: '🇺🇸 United States #04 VLESS'
-  type: vless
-  server: 169.40.42.89
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  servername: yahoo.com
-  client-fingerprint: ios
-- name: '🇩🇪 Germany #02 VLESS'
+- name: '🇩🇪 Germany #01 VLESS'
   type: vless
   server: 31.56.18.99
   port: 443
@@ -324,46 +200,19 @@ proxies:
     short-id: d16188300cd57a53
   servername: play.cloudconsole.ru
   client-fingerprint: chrome
-- name: '🇮🇷 Iran #02 VLESS'
-  type: vless
-  server: leviko-nl5056.shopingggg.ir
-  port: 443
-  uuid: 04812b68-47ad-48ee-b96d-ab9127679634
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs
-    short-id: b725584749527b07
-  servername: s2.frenchymyrsep.click
-- name: '🇸🇬 Singapore #01 VLESS'
-  type: vless
-  server: 163.128.98.104
-  port: 443
-  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
-    short-id: 147ee475565ba91c
-  servername: www.apple.com
 - name: '🇷🇺 Russia #02 VLESS'
   type: vless
-  server: 212.41.11.152
+  server: 9a7c6ct.msk5.hopnode.icu
   port: 443
-  uuid: 1a6fe500-59da-4598-8576-256f06765ffb
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: J_jQq9-SWQZjiMhuPaFV7V2MaJ4pkKgVRaz7x6tmvy8
-    short-id: 16895459a2c7768d
-  servername: ru.sfasti.ru
-  client-fingerprint: chrome
+    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
+    short-id: 2c88f347d4db6b6c
+  servername: 9a7c6ct.msk5.hopnode.icu
 - name: '🌐 Niger #01 VLESS'
   type: vless
   server: 196.196.148.227
@@ -377,33 +226,246 @@ proxies:
     short-id: 5d790b096b251cd7
   servername: 6d0d3ct.se5.h1clayd.shop
   client-fingerprint: firefox
-- name: '🇩🇪 Germany #03 VLESS'
+- name: '🇳🇱 The Netherlands #03 VLESS'
   type: vless
-  server: de-fra-2.opentun.net
+  server: 185.199.158.195
   port: 8443
-  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
+  uuid: 5363e829-4be4-4df3-8648-9ed3ae5e235c
+  udp: true
+  network: tcp
+  tls: true
+  reality-opts:
+    public-key: TqdngXXlb-m19sl5rFjKohTq72BMuSZABWcGRXSuoDY
+    short-id: 7b
+  servername: g.co
+  client-fingerprint: chrome
+- name: '🇫🇷 France #01 VLESS'
+  type: vless
+  server: frn10.mobileemdad.top
+  port: 443
+  uuid: 0e1901cc-77b0-4415-b17f-bb2cc45a9a4b
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ
+    short-id: 377d
+  servername: delivery.mp.microsoft.com
+  client-fingerprint: ios
+- name: '🇷🇺 Russia #03 VLESS'
+  type: vless
+  server: 212.41.11.152
+  port: 443
+  uuid: 1a6fe500-59da-4598-8576-256f06765ffb
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: J_jQq9-SWQZjiMhuPaFV7V2MaJ4pkKgVRaz7x6tmvy8
+    short-id: 16895459a2c7768d
+  servername: ru.sfasti.ru
+  client-fingerprint: chrome
+- name: '🇳🇱 The Netherlands #04 VLESS'
+  type: vless
+  server: 13.141.51.162
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  udp: true
+  network: tcp
+  tls: true
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
+- name: '🇩🇪 Germany #02 VLESS'
+  type: vless
+  server: 185.134.203.106
+  port: 443
+  uuid: 11fbe374-35e9-45f7-8402-01a7b6842768
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  servername: 1.3.3.7
+  client-fingerprint: firefox
+- name: '🇺🇸 United States #01 VLESS'
+  type: vless
+  server: 45.144.112.55
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  servername: yahoo.com
+- name: '🇫🇮 Finland #01 VLESS'
+  type: vless
+  server: 77.83.247.149
+  port: 443
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
+- name: '🇷🇺 Russia #04 VLESS'
+  type: vless
+  server: priliv.tihiyomutick.ru
+  port: 443
+  uuid: 4277d04e-fc6a-4bbb-82a6-f0982f266bf8
   udp: true
   network: grpc
   tls: true
   reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
+    public-key: 3A24ZzadGu_MpVz6gcbbnZYPuctGUHHBGBpkZRl4UTA
+    short-id: 1f46ef09467dc99d
+  servername: priliv.tihiyomutick.ru
+  client-fingerprint: firefox
+- name: '🇩🇪 Germany #03 VLESS'
+  type: vless
+  server: 9.247.23.209
+  port: 443
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
   client-fingerprint: chrome
+- name: '🇺🇸 United States #02 VLESS'
+  type: vless
+  server: direct.newsportal.click
+  port: 8443
+  uuid: 554c6aaa-2265-4fe4-be51-f2d3b32b4250
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI
+    short-id: 10e8df4315515493
+  servername: max.ru
 - name: '🇩🇪 Germany #04 VLESS'
   type: vless
-  server: de-fra-2.opentun.net
-  port: 2053
-  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
+  server: 9.247.23.186
+  port: 443
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
   udp: true
-  network: xhttp
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: firefox
+- name: '🇩🇪 Germany #05 VLESS'
+  type: vless
+  server: de-fra-2.opentun.net
+  port: 443
+  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
     public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
     short-id: be7988e8
   servername: www.bing.com
   client-fingerprint: firefox
-- name: '🇩🇪 Germany #05 VLESS'
+- name: '🇵🇱 Poland #01 VLESS'
+  type: vless
+  server: 45.158.185.170
+  port: 443
+  uuid: d7ab345b-c269-4add-812d-d63d6a6642df
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
+  servername: pl3.omgcloud.ru
+  client-fingerprint: edge
+- name: '🇪🇪 Estonia #01 VLESS'
+  type: vless
+  server: 193.3.189.14
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  network: tcp
+  tls: true
+  reality-opts:
+    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
+    short-id: 8bb8b79f1b956c75
+  servername: ea3933t.fi1.h1clayd.click
+  client-fingerprint: chrome
+- name: '🌍 Other #02 VLESS'
+  type: vless
+  server: caudal-reason.freevideochats.org
+  port: 443
+  uuid: 44c8b101-0548-403f-8396-f8ebdeee0259
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  servername: supersklep.pl
+  client-fingerprint: chrome
+- name: '🇷🇺 Russia #05 VLESS'
+  type: vless
+  server: 94.26.228.10
+  port: 443
+  uuid: 1a6fe500-59da-4598-8576-256f06765ffb
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: J_jQq9-SWQZjiMhuPaFV7V2MaJ4pkKgVRaz7x6tmvy8
+    short-id: 16895459a2c7768d
+  servername: ru.sfasti.ru
+- name: '🇪🇪 Estonia #02 VLESS'
+  type: vless
+  server: 89.125.13.161
+  port: 8443
+  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
+  udp: true
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: 8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA
+    short-id: 14605d12bfd95119
+  servername: ee1.setlocation.top
+  client-fingerprint: firefox
+- name: '🇺🇸 United States #03 VLESS'
+  type: vless
+  server: 154.40.137.87
+  port: 443
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: '🇩🇪 Germany #06 VLESS'
   type: vless
   server: de1.0a0.uk
   port: 443
@@ -417,153 +479,7 @@ proxies:
     short-id: d7f53772804d2cd0
   servername: www.apple.com
   client-fingerprint: chrome
-- name: '🇷🇺 Russia #03 VLESS'
-  type: vless
-  server: 3ac64dg.msk5.hopnode.icu
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  udp: true
-  network: grpc
-  tls: true
-  reality-opts:
-    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
-    short-id: 36042356472229fd
-  servername: 3ac64dg.msk5.hopnode.icu
-- name: '🇳🇱 The Netherlands #02 VLESS'
-  type: vless
-  server: 213.130.137.160
-  port: 443
-  uuid: b5ca5ab3-8cbc-4ac3-89da-9cd360589ecb
-  udp: true
-  network: xhttp
-  tls: true
-  reality-opts:
-    public-key: BvR2i3CJEL9QwNAWKqkkHY3rnqJdOFLyKw5DZ9sA2C8
-    short-id: 812609fa663c57fb
-  servername: panel.freesavesafe.com
-  client-fingerprint: firefox
-- name: '🇷🇺 Russia #04 VLESS'
-  type: vless
-  server: 83.141.70.102
-  port: 443
-  uuid: d061d0e9-1349-499b-99fa-6ff91d23097d
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA
-    short-id: caee11cf164c6e6a
-  servername: ru1.cloudgran.net
-  client-fingerprint: firefox
-- name: '🇩🇪 Germany #06 VLESS'
-  type: vless
-  server: de-fra-2.opentun.net
-  port: 443
-  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
-  client-fingerprint: firefox
-- name: '🇮🇷 Iran #03 VLESS'
-  type: vless
-  server: irus.mobileemdad.top
-  port: 443
-  uuid: d4620566-8c68-477c-a97a-887fdf2502e1
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: dMBDL7ry94pavIxYmzimeyaCqor6fUNb0v3dzHif9xY
-    short-id: e64e9f5eefbffc15
-  servername: play.google.com
-  client-fingerprint: firefox
-- name: '🇷🇺 Russia #05 VLESS'
-  type: vless
-  server: 80.249.131.7
-  port: 443
-  uuid: d4e4c02a-d969-47a6-ba0f-3d433fdac206
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: J_jQq9-SWQZjiMhuPaFV7V2MaJ4pkKgVRaz7x6tmvy8
-    short-id: 16895459a2c7768d
-  servername: wa.sfasti.ru
-  client-fingerprint: firefox
-- name: '🇳🇱 The Netherlands #03 VLESS'
-  type: vless
-  server: 147.45.61.144
-  port: 443
-  uuid: 04812b68-47ad-48ee-b96d-ab9127679634
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs
-    short-id: b725584749527b07
-  servername: s2.frenchymyrsep.click
 - name: '🇩🇪 Germany #07 VLESS'
-  type: vless
-  server: de-fra-2.opentun.net
-  port: 443
-  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
-  client-fingerprint: firefox
-- name: '🇩🇪 Germany #08 VLESS'
-  type: vless
-  server: 138.124.37.18
-  port: 443
-  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
-  udp: true
-  network: tcp
-  tls: true
-  reality-opts:
-    public-key: mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY
-  servername: de-modx.nodexphere.net
-  client-fingerprint: firefox
-- name: '🇷🇺 Russia #06 VLESS'
-  type: vless
-  server: 94.26.228.10
-  port: 443
-  uuid: 1a6fe500-59da-4598-8576-256f06765ffb
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: J_jQq9-SWQZjiMhuPaFV7V2MaJ4pkKgVRaz7x6tmvy8
-    short-id: 16895459a2c7768d
-  servername: ru.sfasti.ru
-- name: '🇳🇱 The Netherlands #04 VLESS'
-  type: vless
-  server: nl-egl-1.opentun.net
-  port: 8443
-  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
-  udp: true
-  network: grpc
-  tls: true
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
-  client-fingerprint: chrome
-- name: '🇩🇪 Germany #09 VLESS'
   type: vless
   server: 91.99.168.213
   port: 443
@@ -576,33 +492,44 @@ proxies:
     short-id: 1c547814
   servername: miro.com
   client-fingerprint: chrome
+- name: '🇺🇸 United States #04 VLESS'
+  type: vless
+  server: 5.181.171.2
+  port: 443
+  uuid: a87bf8a2-17a4-3054-b51e-876b5f1d0f24
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: YNGotlyAx3ELUmi4lxOUjiEDmibqf1pPUTE9o3YYT2Y
+  servername: speed.cloudflare.com
 - name: '🇳🇱 The Netherlands #05 VLESS'
   type: vless
-  server: 130.12.242.106
-  port: 443
-  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
+  server: nl-egl-1.opentun.net
+  port: 2053
+  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
   udp: true
-  network: tcp
-  flow: xtls-rprx-vision
+  network: xhttp
   tls: true
   reality-opts:
-    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
-    short-id: 15affa0af66dfc79
-  servername: deepl.com
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
   client-fingerprint: firefox
-- name: '🇷🇺 Russia #07 VLESS'
+- name: '🇮🇷 Iran #01 VLESS'
   type: vless
-  server: 82.202.177.182
+  server: leviko-nl5056.shopingggg.ir
   port: 443
-  uuid: 330d23e4-cdc4-426d-be7a-1e7e307337ad
+  uuid: 04812b68-47ad-48ee-b96d-ab9127679634
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
-  servername: smart-api02.burevestnik.io
-  client-fingerprint: firefox
+    public-key: tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs
+    short-id: b725584749527b07
+  servername: s2.frenchymyrsep.click
 - name: '🇳🇱 The Netherlands #06 VLESS'
   type: vless
   server: 178.254.168.56
@@ -617,22 +544,35 @@ proxies:
     short-id: 1c3e8241a8743df9
   servername: brointelengence.com
   client-fingerprint: chrome
-- name: '🇮🇷 Iran #04 VLESS'
+- name: '🇸🇬 Singapore #01 VLESS'
   type: vless
-  server: panel.jeprost.ir
-  port: 2083
-  uuid: 105a293f-a7b2-4a51-8f10-2d10c28d1a92
+  server: 163.128.98.104
+  port: 443
+  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
   udp: true
   network: tcp
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8
-    short-id: 3c2fde51018877
-  servername: www.samsung.com
+    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
+    short-id: 147ee475565ba91c
+  servername: www.apple.com
+- name: '🇳🇱 The Netherlands #07 VLESS'
+  type: vless
+  server: nl-egl-1.opentun.net
+  port: 8443
+  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
+  udp: true
+  network: grpc
+  tls: true
+  reality-opts:
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
   client-fingerprint: chrome
 - name: '🇺🇸 United States #05 VLESS'
   type: vless
-  server: 45.144.112.55
+  server: 169.40.42.89
   port: 443
   uuid: d65cc14c-f53f-4fe2-b262-97856601319c
   udp: true
@@ -643,45 +583,88 @@ proxies:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
   servername: yahoo.com
-- name: '🇫🇮 Finland #02 VLESS'
+  client-fingerprint: ios
+- name: '🇮🇷 Iran #02 VLESS'
   type: vless
-  server: 77.83.247.149
+  server: irus.mobileemdad.top
   port: 443
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  uuid: d4620566-8c68-477c-a97a-887fdf2502e1
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-- name: '🌐 Bulgaria #01 VLESS'
+    public-key: dMBDL7ry94pavIxYmzimeyaCqor6fUNb0v3dzHif9xY
+    short-id: e64e9f5eefbffc15
+  servername: play.google.com
+  client-fingerprint: firefox
+- name: '🇩🇪 Germany #08 VLESS'
   type: vless
-  server: 170.168.43.28
+  server: deu196.unboundaccess.org
   port: 443
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  uuid: f788e136-b245-4617-9d41-b505c7f41ef9
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
-    short-id: c8ac2d3510a3907b
-  servername: betmenvpn.store
+    public-key: BhTJ3phnq-Z-10aFKSsj1lzhA8mULR4L6leE4-0WTAs
+  servername: www.bing.com
+  client-fingerprint: chrome
+- name: '🇬🇧 United Kingdom #02 VLESS'
+  type: vless
+  server: uk5c.0a0.uk
+  port: 443
+  uuid: eaeb11df-db7e-48e1-8083-2f8550cca695
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo
+    short-id: 4a1fc9b79d8314d4
+  servername: www.apple.com
+- name: '🇵🇱 Poland #02 VLESS'
+  type: vless
+  server: 201.58.178.197
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
+    short-id: 0df067145606c0b0
+  servername: lesson4.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: '🇷🇺 Russia #06 VLESS'
+  type: vless
+  server: 80.249.131.7
+  port: 443
+  uuid: d4e4c02a-d969-47a6-ba0f-3d433fdac206
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: J_jQq9-SWQZjiMhuPaFV7V2MaJ4pkKgVRaz7x6tmvy8
+    short-id: 16895459a2c7768d
+  servername: wa.sfasti.ru
+  client-fingerprint: firefox
 - name: '🇺🇸 United States #06 VLESS'
   type: vless
-  server: 38.145.220.193
+  server: 5.181.171.2
   port: 443
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  uuid: 8e6acce9-8b56-7190-d491-7d84f8189e26
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
-    short-id: 446efed1ff571486
-  servername: www.cloudflare.com
+    public-key: YNGotlyAx3ELUmi4lxOUjiEDmibqf1pPUTE9o3YYT2Y
+  servername: speed.cloudflare.com
+  client-fingerprint: chrome
 - name: '🇸🇪 Sweden #01 VLESS'
   type: vless
   server: 94.185.83.38
@@ -696,20 +679,33 @@ proxies:
     short-id: 1c3e8241a8743df9
   servername: brointelengence.com
   client-fingerprint: chrome
-- name: '🇫🇷 France #03 VLESS'
+- name: '🇳🇱 The Netherlands #08 VLESS'
   type: vless
-  server: 161.97.160.224
+  server: 130.12.242.106
   port: 443
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
   udp: true
   network: tcp
-  flow: xtls-rprx-vision-udp443
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-    short-id: e6
-  servername: passport.yandex.ru
-  client-fingerprint: chrome
+    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
+    short-id: 15affa0af66dfc79
+  servername: deepl.com
+  client-fingerprint: random
+- name: '🌐 Bulgaria #01 VLESS'
+  type: vless
+  server: 170.168.43.28
+  port: 443
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
+    short-id: c8ac2d3510a3907b
+  servername: betmenvpn.store
 - name: '🇳🇱 Netherlands #01 VLESS'
   type: vless
   server: 72.57.78.170
@@ -722,7 +718,45 @@ proxies:
     public-key: AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y
     short-id: fced7dc1d1f38b1e
   servername: www.samsung.com
+- name: '🇳🇱 The Netherlands #09 VLESS'
+  type: vless
+  server: 135.126.12.63
+  port: 443
+  uuid: ef425596-cebf-4b9a-a717-e8723a9af17c
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: RKk0ZI_HLCIcKazpSNmHMj8ZSAS9zMbkJyEEOSgGFDs
+    short-id: 06160f2c28b98314
+  servername: nl11.haar.lol
+  client-fingerprint: qq
+- name: '🇩🇪 Germany #09 VLESS'
+  type: vless
+  server: 5.175.161.102
+  port: 443
+  uuid: 7d63243c-983e-44db-a1b8-13dc3fd6f7a2
+  udp: true
+  network: xhttp
+  tls: true
+  reality-opts:
+    public-key: x3hvcm2GsiqkNhYvWkqYSNU2e48z-FwE6DerH4N8qEA
+  servername: d2.source-open.cc
 - name: '🇺🇸 United States #07 VLESS'
+  type: vless
+  server: 38.145.220.193
+  port: 443
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  servername: www.cloudflare.com
+- name: '🇺🇸 United States #08 VLESS'
   type: vless
   server: 167.17.69.171
   port: 443
@@ -735,46 +769,6 @@ proxies:
     public-key: ALT8hIGeZEhi0sQFbXP_ntBg8Xo-v7i0YCLrqTnBxRk
     short-id: 0990d22f
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: '🇩🇪 Germany #10 VLESS'
-  type: vless
-  server: 188.245.244.197
-  port: 8443
-  uuid: 00472fdf-bec3-4630-8c95-12fe229a6d8a
-  udp: true
-  network: tcp
-  tls: true
-  reality-opts:
-    public-key: wF5ft9n7QwEoNxAWeCkv14Ywvepea1KqkPa526WZlWI
-    short-id: 6d11abfff63adc7f
-  servername: play.google.com
-  client-fingerprint: chrome
-- name: '🇫🇮 Finland #03 VLESS'
-  type: vless
-  server: 2.29.176.202
-  port: 8443
-  uuid: 00472fdf-bec3-4630-8c95-12fe229a6d8a
-  udp: true
-  network: tcp
-  tls: true
-  reality-opts:
-    public-key: wF5ft9n7QwEoNxAWeCkv14Ywvepea1KqkPa526WZlWI
-    short-id: 6d11abfff63adc7f
-  servername: play.google.com
-  client-fingerprint: chrome
-- name: '🇹🇷 Turkey #01 VLESS'
-  type: vless
-  server: 185.227.137.69
-  port: 443
-  uuid: 011d2d7b-621c-4640-ac85-4bbe626d8db0
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: D0XU_vaxhJewIPzWLbXIVHfoq68Jcu48HUp9I4r30xU
-    short-id: d211e464747fdf2c
-  servername: www.digiturunc.com
   client-fingerprint: chrome
 
 proxy-groups:
@@ -793,64 +787,64 @@ proxy-groups:
   - 🇳🇱 Netherlands
   - 🇷🇺 Russia
   - 🇸🇪 Sweden
-  - 🇹🇷 Turkey
-  - 🇨🇭 Switzerland
+  - 🇪🇪 Estonia
+  - 🇵🇱 Poland
   - 🇫🇮 Finland
   - 🌍 Other
   - DIRECT
 - name: ⚡ Fastest
   type: url-test
   proxies:
-  - '🇺🇸 United States #01 VLESS'
-  - '🇨🇭 Switzerland #01 VLESS'
-  - '🇺🇸 United States #02 VLESS'
   - '🇬🇧 United Kingdom #01 VLESS'
-  - '🇫🇮 Finland #01 VLESS'
-  - '🇺🇸 United States #03 VLESS'
   - '🌍 Other #01 VLESS'
-  - '🇷🇺 Russia #01 VLESS'
-  - '🇫🇷 France #01 VLESS'
   - '🇳🇱 The Netherlands #01 VLESS'
-  - '🇬🇧 United Kingdom #02 VLESS'
+  - '🇳🇱 The Netherlands #02 VLESS'
+  - '🇷🇺 Russia #01 VLESS'
+  - '🌐 Greece #01 VLESS'
   - '🇩🇪 Germany #01 VLESS'
-  - '🇫🇷 France #02 VLESS'
-  - '🇮🇷 Iran #01 VLESS'
-  - '🇺🇸 United States #04 VLESS'
-  - '🇩🇪 Germany #02 VLESS'
-  - '🇮🇷 Iran #02 VLESS'
-  - '🇸🇬 Singapore #01 VLESS'
   - '🇷🇺 Russia #02 VLESS'
   - '🌐 Niger #01 VLESS'
+  - '🇳🇱 The Netherlands #03 VLESS'
+  - '🇫🇷 France #01 VLESS'
+  - '🇷🇺 Russia #03 VLESS'
+  - '🇳🇱 The Netherlands #04 VLESS'
+  - '🇩🇪 Germany #02 VLESS'
+  - '🇺🇸 United States #01 VLESS'
+  - '🇫🇮 Finland #01 VLESS'
+  - '🇷🇺 Russia #04 VLESS'
   - '🇩🇪 Germany #03 VLESS'
+  - '🇺🇸 United States #02 VLESS'
   - '🇩🇪 Germany #04 VLESS'
   - '🇩🇪 Germany #05 VLESS'
-  - '🇷🇺 Russia #03 VLESS'
-  - '🇳🇱 The Netherlands #02 VLESS'
-  - '🇷🇺 Russia #04 VLESS'
-  - '🇩🇪 Germany #06 VLESS'
-  - '🇮🇷 Iran #03 VLESS'
+  - '🇵🇱 Poland #01 VLESS'
+  - '🇪🇪 Estonia #01 VLESS'
+  - '🌍 Other #02 VLESS'
   - '🇷🇺 Russia #05 VLESS'
-  - '🇳🇱 The Netherlands #03 VLESS'
+  - '🇪🇪 Estonia #02 VLESS'
+  - '🇺🇸 United States #03 VLESS'
+  - '🇩🇪 Germany #06 VLESS'
   - '🇩🇪 Germany #07 VLESS'
-  - '🇩🇪 Germany #08 VLESS'
-  - '🇷🇺 Russia #06 VLESS'
-  - '🇳🇱 The Netherlands #04 VLESS'
-  - '🇩🇪 Germany #09 VLESS'
+  - '🇺🇸 United States #04 VLESS'
   - '🇳🇱 The Netherlands #05 VLESS'
-  - '🇷🇺 Russia #07 VLESS'
+  - '🇮🇷 Iran #01 VLESS'
   - '🇳🇱 The Netherlands #06 VLESS'
-  - '🇮🇷 Iran #04 VLESS'
+  - '🇸🇬 Singapore #01 VLESS'
+  - '🇳🇱 The Netherlands #07 VLESS'
   - '🇺🇸 United States #05 VLESS'
-  - '🇫🇮 Finland #02 VLESS'
-  - '🌐 Bulgaria #01 VLESS'
+  - '🇮🇷 Iran #02 VLESS'
+  - '🇩🇪 Germany #08 VLESS'
+  - '🇬🇧 United Kingdom #02 VLESS'
+  - '🇵🇱 Poland #02 VLESS'
+  - '🇷🇺 Russia #06 VLESS'
   - '🇺🇸 United States #06 VLESS'
   - '🇸🇪 Sweden #01 VLESS'
-  - '🇫🇷 France #03 VLESS'
+  - '🇳🇱 The Netherlands #08 VLESS'
+  - '🌐 Bulgaria #01 VLESS'
   - '🇳🇱 Netherlands #01 VLESS'
+  - '🇳🇱 The Netherlands #09 VLESS'
+  - '🇩🇪 Germany #09 VLESS'
   - '🇺🇸 United States #07 VLESS'
-  - '🇩🇪 Germany #10 VLESS'
-  - '🇫🇮 Finland #03 VLESS'
-  - '🇹🇷 Turkey #01 VLESS'
+  - '🇺🇸 United States #08 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
@@ -871,42 +865,43 @@ proxy-groups:
 - name: 🤖 AI Services
   type: url-test
   proxies:
-  - '🇺🇸 United States #01 VLESS'
-  - '🇺🇸 United States #02 VLESS'
   - '🇬🇧 United Kingdom #01 VLESS'
-  - '🇺🇸 United States #03 VLESS'
-  - '🇬🇧 United Kingdom #02 VLESS'
   - '🇩🇪 Germany #01 VLESS'
-  - '🇺🇸 United States #04 VLESS'
   - '🇩🇪 Germany #02 VLESS'
-  - '🇸🇬 Singapore #01 VLESS'
+  - '🇺🇸 United States #01 VLESS'
   - '🇩🇪 Germany #03 VLESS'
+  - '🇺🇸 United States #02 VLESS'
   - '🇩🇪 Germany #04 VLESS'
   - '🇩🇪 Germany #05 VLESS'
+  - '🇺🇸 United States #03 VLESS'
   - '🇩🇪 Germany #06 VLESS'
   - '🇩🇪 Germany #07 VLESS'
-  - '🇩🇪 Germany #08 VLESS'
-  - '🇩🇪 Germany #09 VLESS'
+  - '🇺🇸 United States #04 VLESS'
+  - '🇸🇬 Singapore #01 VLESS'
   - '🇺🇸 United States #05 VLESS'
+  - '🇩🇪 Germany #08 VLESS'
+  - '🇬🇧 United Kingdom #02 VLESS'
   - '🇺🇸 United States #06 VLESS'
+  - '🇩🇪 Germany #09 VLESS'
   - '🇺🇸 United States #07 VLESS'
-  - '🇩🇪 Germany #10 VLESS'
+  - '🇺🇸 United States #08 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
 - name: 🎬 Streaming
   type: url-test
   proxies:
+  - '🇬🇧 United Kingdom #01 VLESS'
   - '🇺🇸 United States #01 VLESS'
   - '🇺🇸 United States #02 VLESS'
-  - '🇬🇧 United Kingdom #01 VLESS'
   - '🇺🇸 United States #03 VLESS'
-  - '🇬🇧 United Kingdom #02 VLESS'
   - '🇺🇸 United States #04 VLESS'
   - '🇸🇬 Singapore #01 VLESS'
   - '🇺🇸 United States #05 VLESS'
+  - '🇬🇧 United Kingdom #02 VLESS'
   - '🇺🇸 United States #06 VLESS'
   - '🇺🇸 United States #07 VLESS'
+  - '🇺🇸 United States #08 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
@@ -920,6 +915,7 @@ proxy-groups:
   - '🇺🇸 United States #05 VLESS'
   - '🇺🇸 United States #06 VLESS'
   - '🇺🇸 United States #07 VLESS'
+  - '🇺🇸 United States #08 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
 - name: 🇸🇬 Singapore
@@ -940,7 +936,6 @@ proxy-groups:
   - '🇩🇪 Germany #07 VLESS'
   - '🇩🇪 Germany #08 VLESS'
   - '🇩🇪 Germany #09 VLESS'
-  - '🇩🇪 Germany #10 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
 - name: 🇬🇧 United Kingdom
@@ -954,8 +949,6 @@ proxy-groups:
   type: url-test
   proxies:
   - '🇫🇷 France #01 VLESS'
-  - '🇫🇷 France #02 VLESS'
-  - '🇫🇷 France #03 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
 - name: 🇳🇱 Netherlands
@@ -967,7 +960,10 @@ proxy-groups:
   - '🇳🇱 The Netherlands #04 VLESS'
   - '🇳🇱 The Netherlands #05 VLESS'
   - '🇳🇱 The Netherlands #06 VLESS'
+  - '🇳🇱 The Netherlands #07 VLESS'
+  - '🇳🇱 The Netherlands #08 VLESS'
   - '🇳🇱 Netherlands #01 VLESS'
+  - '🇳🇱 The Netherlands #09 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
 - name: 🇷🇺 Russia
@@ -979,7 +975,6 @@ proxy-groups:
   - '🇷🇺 Russia #04 VLESS'
   - '🇷🇺 Russia #05 VLESS'
   - '🇷🇺 Russia #06 VLESS'
-  - '🇷🇺 Russia #07 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
 - name: 🇸🇪 Sweden
@@ -988,30 +983,31 @@ proxy-groups:
   - '🇸🇪 Sweden #01 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
-- name: 🇹🇷 Turkey
+- name: 🇪🇪 Estonia
   type: url-test
   proxies:
-  - '🇹🇷 Turkey #01 VLESS'
+  - '🇪🇪 Estonia #01 VLESS'
+  - '🇪🇪 Estonia #02 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
-- name: 🇨🇭 Switzerland
+- name: 🇵🇱 Poland
   type: url-test
   proxies:
-  - '🇨🇭 Switzerland #01 VLESS'
+  - '🇵🇱 Poland #01 VLESS'
+  - '🇵🇱 Poland #02 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
 - name: 🇫🇮 Finland
   type: url-test
   proxies:
   - '🇫🇮 Finland #01 VLESS'
-  - '🇫🇮 Finland #02 VLESS'
-  - '🇫🇮 Finland #03 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
 - name: 🌍 Other
   type: url-test
   proxies:
   - '🌍 Other #01 VLESS'
+  - '🌍 Other #02 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
 
