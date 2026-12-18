@@ -71,12 +71,11 @@
         "🇳🇱 The Netherlands #03 VLESS",
         "🌍 Other #01 VLESS",
         "🇹🇷 Türkiye #01 VLESS",
-        "🇳🇱 Netherlands #01 VLESS",
+        "🇺🇸 United States #03 VLESS",
         "🇫🇷 France #01 VLESS",
-        "🇫🇮 Finland #01 VLESS",
-        "🇮🇹 Italy #01 VLESS",
+        "🇳🇱 Netherlands #01 VLESS",
         "🇳🇱 The Netherlands #04 VLESS",
-        "🇳🇱 Netherlands #02 VLESS",
+        "🇫🇮 Finland #01 VLESS",
         "🇳🇱 The Netherlands #05 VLESS",
         "🇳🇱 The Netherlands #06 VLESS",
         "🇳🇱 The Netherlands #07 VLESS",
@@ -90,7 +89,7 @@
         "🇸🇪 Sweden #02 VLESS",
         "🌐 Lithuania #02 VLESS",
         "🇸🇪 Sweden #03 VLESS",
-        "🇺🇸 United States #03 VLESS",
+        "🇺🇸 United States #04 VLESS",
         "🇫🇮 Finland #02 VLESS",
         "🇩🇪 Germany #11 VLESS",
         "🇵🇱 Poland #03 VLESS",
@@ -104,6 +103,7 @@
         "🌐 Croatia #01 VLESS",
         "🌐 Georgia #01 VLESS",
         "🇷🇺 Russia #02 VLESS",
+        "🇨🇭 Switzerland #01 VLESS",
         "direct"
       ]
     },
@@ -128,12 +128,11 @@
         "🇳🇱 The Netherlands #03 VLESS",
         "🌍 Other #01 VLESS",
         "🇹🇷 Türkiye #01 VLESS",
-        "🇳🇱 Netherlands #01 VLESS",
+        "🇺🇸 United States #03 VLESS",
         "🇫🇷 France #01 VLESS",
-        "🇫🇮 Finland #01 VLESS",
-        "🇮🇹 Italy #01 VLESS",
+        "🇳🇱 Netherlands #01 VLESS",
         "🇳🇱 The Netherlands #04 VLESS",
-        "🇳🇱 Netherlands #02 VLESS",
+        "🇫🇮 Finland #01 VLESS",
         "🇳🇱 The Netherlands #05 VLESS",
         "🇳🇱 The Netherlands #06 VLESS",
         "🇳🇱 The Netherlands #07 VLESS",
@@ -147,7 +146,7 @@
         "🇸🇪 Sweden #02 VLESS",
         "🌐 Lithuania #02 VLESS",
         "🇸🇪 Sweden #03 VLESS",
-        "🇺🇸 United States #03 VLESS",
+        "🇺🇸 United States #04 VLESS",
         "🇫🇮 Finland #02 VLESS",
         "🇩🇪 Germany #11 VLESS",
         "🇵🇱 Poland #03 VLESS",
@@ -160,7 +159,8 @@
         "🇦🇹 Austria #01 VLESS",
         "🌐 Croatia #01 VLESS",
         "🌐 Georgia #01 VLESS",
-        "🇷🇺 Russia #02 VLESS"
+        "🇷🇺 Russia #02 VLESS",
+        "🇨🇭 Switzerland #01 VLESS"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "300s",
@@ -187,14 +187,14 @@
         "🇳🇱 The Netherlands #03 VLESS",
         "🌍 Other #01 VLESS",
         "🇹🇷 Türkiye #01 VLESS",
-        "🇳🇱 Netherlands #01 VLESS",
+        "🇺🇸 United States #03 VLESS",
         "🇫🇷 France #01 VLESS",
-        "🇫🇮 Finland #01 VLESS",
-        "🇮🇹 Italy #01 VLESS",
+        "🇳🇱 Netherlands #01 VLESS",
         "🇳🇱 The Netherlands #04 VLESS",
-        "🇳🇱 Netherlands #02 VLESS",
+        "🇫🇮 Finland #01 VLESS",
         "🇳🇱 The Netherlands #05 VLESS",
-        "🇳🇱 The Netherlands #06 VLESS"
+        "🇳🇱 The Netherlands #06 VLESS",
+        "🇳🇱 The Netherlands #07 VLESS"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "300s",
@@ -564,21 +564,22 @@
     },
     {
       "type": "vless",
-      "tag": "🇳🇱 Netherlands #01 VLESS",
-      "server": "72.57.78.170",
+      "tag": "🇺🇸 United States #03 VLESS",
+      "server": "45.144.112.55",
       "server_port": 443,
-      "uuid": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
+      "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.samsung.com",
+        "server_name": "yahoo.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y",
-          "short_id": "fced7dc1d1f38b1e"
+          "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+          "short_id": "c39cc7310a"
         }
       }
     },
@@ -605,43 +606,21 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 Finland #01 VLESS",
-      "server": "77.83.247.149",
+      "tag": "🇳🇱 Netherlands #01 VLESS",
+      "server": "72.57.78.170",
       "server_port": 443,
-      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
-      "flow": "xtls-rprx-vision",
+      "uuid": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "www.samsung.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
-          "short_id": "1b430b2d"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇹 Italy #01 VLESS",
-      "server": "45.144.112.55",
-      "server_port": 443,
-      "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "yahoo.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-          "short_id": "c39cc7310a"
+          "public_key": "AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y",
+          "short_id": "fced7dc1d1f38b1e"
         }
       }
     },
@@ -668,22 +647,22 @@
     },
     {
       "type": "vless",
-      "tag": "🇳🇱 Netherlands #02 VLESS",
-      "server": "155.94.135.176",
+      "tag": "🇫🇮 Finland #01 VLESS",
+      "server": "77.83.247.149",
       "server_port": 443,
-      "uuid": "08c66d85-3958-48f7-9292-b09585e21774",
+      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.blokker.nl",
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4",
-          "short_id": "99b8d353e73e0b27"
+          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
+          "short_id": "1b430b2d"
         }
       }
     },
@@ -965,7 +944,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 United States #03 VLESS",
+      "tag": "🇺🇸 United States #04 VLESS",
       "server": "207.56.137.51",
       "server_port": 443,
       "uuid": "01ada9fb-fa2f-45da-a0d0-bce80cdf433b",
@@ -1252,6 +1231,27 @@
           "enabled": true,
           "public_key": "p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw",
           "short_id": "c167e57472d8b20e"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇭 Switzerland #01 VLESS",
+      "server": "91.92.155.128",
+      "server_port": 443,
+      "uuid": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.external.exit69.eclipsecore.is",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "yTEiEJGOb-Bq3rrT22utICzGBGM1DTe9uxjGqJYrAF8",
+          "short_id": "dbbdce4571ac9856"
         }
       }
     },

@@ -1,6 +1,6 @@
 # ╔══════════════════════════════════════════════════════════════════════════════╗
 # ║                  zorVPN — 100% Verified Green Subscription                 ║
-# ║  Auto-generated: 2026-12-18T11:43:01Z                                  ║
+# ║  Auto-generated: 2026-12-18T17:00:40Z                                  ║
 # ║  Nodes:   50 | Countries: 13 | Tested: 100% Functional Latency Verified        ║
 # ║  Compatible: Clash Verge Rev, ClashX, Stash, Shadowrocket, FlClash, Sing-box║
 # ╚══════════════════════════════════════════════════════════════════════════════╝
@@ -336,18 +336,19 @@ proxies:
     public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
   servername: www.samsung.com
   client-fingerprint: chrome
-- name: '🇳🇱 Netherlands #01 VLESS'
+- name: '🇺🇸 United States #03 VLESS'
   type: vless
-  server: 72.57.78.170
+  server: 45.144.112.55
   port: 443
-  uuid: 30371d35-af2a-4ed4-a7c7-d45a03a37a4d
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
   udp: true
-  network: xhttp
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y
-    short-id: fced7dc1d1f38b1e
-  servername: www.samsung.com
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  servername: yahoo.com
 - name: '🇫🇷 France #01 VLESS'
   type: vless
   server: 166.0.132.251
@@ -362,32 +363,18 @@ proxies:
     short-id: 4d5f27a11c2c1247
   servername: cdn.external.exit60.eclipsecore.is
   client-fingerprint: ios
-- name: '🇫🇮 Finland #01 VLESS'
+- name: '🇳🇱 Netherlands #01 VLESS'
   type: vless
-  server: 77.83.247.149
+  server: 72.57.78.170
   port: 443
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  uuid: 30371d35-af2a-4ed4-a7c7-d45a03a37a4d
   udp: true
-  network: tcp
-  flow: xtls-rprx-vision
+  network: xhttp
   tls: true
   reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-- name: '🇮🇹 Italy #01 VLESS'
-  type: vless
-  server: 45.144.112.55
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  servername: yahoo.com
+    public-key: AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y
+    short-id: fced7dc1d1f38b1e
+  servername: www.samsung.com
 - name: '🇳🇱 The Netherlands #04 VLESS'
   type: vless
   server: 147.45.61.144
@@ -401,19 +388,19 @@ proxies:
     public-key: tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs
     short-id: b725584749527b07
   servername: s2.frenchymyrsep.click
-- name: '🇳🇱 Netherlands #02 VLESS'
+- name: '🇫🇮 Finland #01 VLESS'
   type: vless
-  server: 155.94.135.176
+  server: 77.83.247.149
   port: 443
-  uuid: 08c66d85-3958-48f7-9292-b09585e21774
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
-    short-id: 99b8d353e73e0b27
-  servername: www.blokker.nl
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
 - name: '🇳🇱 The Netherlands #05 VLESS'
   type: vless
   server: 195.189.97.12
@@ -594,7 +581,7 @@ proxies:
     short-id: dc63805f933ff889
   servername: se3.oblako-pro.top
   client-fingerprint: chrome
-- name: '🇺🇸 United States #03 VLESS'
+- name: '🇺🇸 United States #04 VLESS'
   type: vless
   server: 207.56.137.51
   port: 443
@@ -785,6 +772,20 @@ proxies:
     short-id: c167e57472d8b20e
   servername: ru-out.eclipsecore.is
   client-fingerprint: chrome
+- name: '🇨🇭 Switzerland #01 VLESS'
+  type: vless
+  server: 91.92.155.128
+  port: 443
+  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: yTEiEJGOb-Bq3rrT22utICzGBGM1DTe9uxjGqJYrAF8
+    short-id: dbbdce4571ac9856
+  servername: cdn.external.exit69.eclipsecore.is
+  client-fingerprint: chrome
 
 proxy-groups:
 - name: 🎯 zorVPN
@@ -801,10 +802,10 @@ proxy-groups:
   - 🇳🇱 Netherlands
   - 🇷🇺 Russia
   - 🇸🇪 Sweden
-  - 🇮🇹 Italy
   - 🇵🇱 Poland
   - 🇧🇷 Brazil
   - 🇦🇹 Austria
+  - 🇨🇭 Switzerland
   - 🇫🇮 Finland
   - 🌍 Other
   - DIRECT
@@ -828,12 +829,11 @@ proxy-groups:
   - '🇳🇱 The Netherlands #03 VLESS'
   - '🌍 Other #01 VLESS'
   - '🇹🇷 Türkiye #01 VLESS'
-  - '🇳🇱 Netherlands #01 VLESS'
+  - '🇺🇸 United States #03 VLESS'
   - '🇫🇷 France #01 VLESS'
-  - '🇫🇮 Finland #01 VLESS'
-  - '🇮🇹 Italy #01 VLESS'
+  - '🇳🇱 Netherlands #01 VLESS'
   - '🇳🇱 The Netherlands #04 VLESS'
-  - '🇳🇱 Netherlands #02 VLESS'
+  - '🇫🇮 Finland #01 VLESS'
   - '🇳🇱 The Netherlands #05 VLESS'
   - '🇳🇱 The Netherlands #06 VLESS'
   - '🇳🇱 The Netherlands #07 VLESS'
@@ -847,7 +847,7 @@ proxy-groups:
   - '🇸🇪 Sweden #02 VLESS'
   - '🌐 Lithuania #02 VLESS'
   - '🇸🇪 Sweden #03 VLESS'
-  - '🇺🇸 United States #03 VLESS'
+  - '🇺🇸 United States #04 VLESS'
   - '🇫🇮 Finland #02 VLESS'
   - '🇩🇪 Germany #11 VLESS'
   - '🇵🇱 Poland #03 VLESS'
@@ -861,6 +861,7 @@ proxy-groups:
   - '🌐 Croatia #01 VLESS'
   - '🌐 Georgia #01 VLESS'
   - '🇷🇺 Russia #02 VLESS'
+  - '🇨🇭 Switzerland #01 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
@@ -875,7 +876,7 @@ proxy-groups:
   - 🇳🇱 Netherlands
   - 🇷🇺 Russia
   - 🇸🇪 Sweden
-  - 🇮🇹 Italy
+  - 🇵🇱 Poland
   url: http://cp.cloudflare.com/generate_204
   interval: 300
 - name: 🤖 AI Services
@@ -891,10 +892,11 @@ proxy-groups:
   - '🇩🇪 Germany #06 VLESS'
   - '🇩🇪 Germany #07 VLESS'
   - '🇺🇸 United States #02 VLESS'
+  - '🇺🇸 United States #03 VLESS'
   - '🇩🇪 Germany #08 VLESS'
   - '🇩🇪 Germany #09 VLESS'
   - '🇩🇪 Germany #10 VLESS'
-  - '🇺🇸 United States #03 VLESS'
+  - '🇺🇸 United States #04 VLESS'
   - '🇩🇪 Germany #11 VLESS'
   - '🇩🇪 Germany #12 VLESS'
   - '🇬🇧 United Kingdom #02 VLESS'
@@ -910,6 +912,7 @@ proxy-groups:
   - '🇺🇸 United States #01 VLESS'
   - '🇺🇸 United States #02 VLESS'
   - '🇺🇸 United States #03 VLESS'
+  - '🇺🇸 United States #04 VLESS'
   - '🇬🇧 United Kingdom #02 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
@@ -920,6 +923,7 @@ proxy-groups:
   - '🇺🇸 United States #01 VLESS'
   - '🇺🇸 United States #02 VLESS'
   - '🇺🇸 United States #03 VLESS'
+  - '🇺🇸 United States #04 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
 - name: 🇩🇪 Germany
@@ -962,7 +966,6 @@ proxy-groups:
   - '🇳🇱 The Netherlands #03 VLESS'
   - '🇳🇱 Netherlands #01 VLESS'
   - '🇳🇱 The Netherlands #04 VLESS'
-  - '🇳🇱 Netherlands #02 VLESS'
   - '🇳🇱 The Netherlands #05 VLESS'
   - '🇳🇱 The Netherlands #06 VLESS'
   - '🇳🇱 The Netherlands #07 VLESS'
@@ -984,12 +987,6 @@ proxy-groups:
   - '🇸🇪 Sweden #03 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
-- name: 🇮🇹 Italy
-  type: url-test
-  proxies:
-  - '🇮🇹 Italy #01 VLESS'
-  url: http://cp.cloudflare.com/generate_204
-  interval: 300
 - name: 🇵🇱 Poland
   type: url-test
   proxies:
@@ -1008,6 +1005,12 @@ proxy-groups:
   type: url-test
   proxies:
   - '🇦🇹 Austria #01 VLESS'
+  url: http://cp.cloudflare.com/generate_204
+  interval: 300
+- name: 🇨🇭 Switzerland
+  type: url-test
+  proxies:
+  - '🇨🇭 Switzerland #01 VLESS'
   url: http://cp.cloudflare.com/generate_204
   interval: 300
 - name: 🇫🇮 Finland
